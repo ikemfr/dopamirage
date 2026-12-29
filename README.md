@@ -124,6 +124,7 @@ To deploy: copy `index.html` together with `fonts/` (and optionally `docs/guide/
 ```
 dopamirage/
 ├── index.html          # the whole application
+├── robots.txt          # asks all crawlers to stay out
 ├── README.md
 ├── LICENSE             # MIT (code) + notes on bundled material
 ├── fonts/              # self-hosted web fonts + OFL.txt

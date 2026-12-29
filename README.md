@@ -92,7 +92,7 @@ None of these are miracles, and none of them are treatment. Dopamirage is **not 
 ## Run it
 
 ```bash
-git clone https://github.com/<your-org>/dopamirage.git
+git clone https://github.com/ikemfr/dopamirage.git
 cd dopamirage
 # any static server will do
 python3 -m http.server 8000
@@ -126,13 +126,17 @@ dopamirage/
 ├── index.html          # the whole application
 ├── robots.txt          # asks all crawlers to stay out
 ├── README.md
-├── LICENSE             # MIT (code) + notes on bundled material
+├── LICENSE             # MIT
+├── THIRD_PARTY_NOTICES.md  # fonts and quoted passages
+├── vercel.json         # security headers + noindex
+├── apple-touch-icon.png
 ├── fonts/              # self-hosted web fonts + OFL.txt
 ├── scripts/
 │   └── build-css.mjs   # regenerates the inlined Tailwind CSS
 └── docs/
     ├── RIGHTS_AND_ETHICS.md   # rights & ethics review (all 5 languages)
     ├── portal.png
+    ├── og-image.jpg
     └── guide/            # demo clips for the guide page (animated WebP)
         ├── en/  ja/  es/  pt/  zh/
         └── nav · veil · wick · inkbleed · kizuna · tsubomi · hokou .webp

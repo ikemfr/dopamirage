@@ -2,7 +2,7 @@
 <html lang="en" class="l-latin">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#F4EFE6" />
 <title>Dopamirage — quiet rooms for a brain on too many feeds</title>
 <meta name="description" content="Dopamirage is a quiet, low-stimulation web space: six simple rooms for slow reading, paced breathing, a real-time candle and focus timer, soft light, and steady walking. No accounts, no feeds, nothing to keep you longer than you need." />
@@ -16,16 +16,25 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <!-- Inline SVG favicon — a single warm dot inside a thin ring, like a still candle flame. Cream background matches the portal. -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F4EFE6'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%231A1A1A' stroke-width='1.4' opacity='0.45'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23B89456'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23B89456' stroke-width='0.8' opacity='0.6'/%3E%3C/svg%3E" />
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='34' fill='%23F4EFE6'/%3E%3Ccircle cx='90' cy='90' r='62' fill='none' stroke='%231A1A1A' stroke-width='3.6' opacity='0.42'/%3E%3Ccircle cx='90' cy='90' r='20' fill='%23B89456'/%3E%3Ccircle cx='90' cy='90' r='38' fill='none' stroke='%23B89456' stroke-width='2.2' opacity='0.55'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Dopamirage — quiet rooms for a brain on too many feeds" />
 <meta property="og:description" content="Six quiet rooms: slow reading, paced breathing, a real-time candle, soft light and steady walking — a calm alternative to the endless feed." />
-<meta property="og:locale" content="ja_JP" />
-<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:url" content="https://dopamirage.vercel.app/" />
+<meta property="og:image" content="https://dopamirage.vercel.app/docs/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="The Dopamirage entrance: six quiet rooms" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:site_name" content="Dopamirage" />
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://dopamirage.vercel.app/docs/og-image.jpg" />
 <meta name="twitter:title" content="Dopamirage" />
 <meta name="twitter:description" content="Six rooms for an unhurried mind. Quiet, slow, and free of feeds." />
 <!-- Schema.org -->
@@ -39,13 +48,13 @@
 "applicationCategory": "LifestyleApplication",
 "operatingSystem": "Any",
 "inLanguage": ["en", "ja", "es", "pt", "zh-Hans"],
-"offers": { "@type": "Offer", "price": "0" },
+"offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
 "creator": { "@type": "Organization", "name": "Dopamirage" },
 "keywords": "slow media, calm technology, slow reading, paced breathing, focus timer, digital wellbeing"
 }
 </script>
 <!-- Tailwind utilities, compiled & inlined (scripts/build-css.mjs) — no CDN request -->
-<style id="tw">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.invisible{visibility:hidden}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.bottom-5{bottom:1.25rem}.bottom-6{bottom:1.5rem}.bottom-8{bottom:2rem}.left-0{left:0}.left-1{left:.25rem}.left-1\/2{left:50%}.left-6{left:1.5rem}.right-0{right:0}.right-5{right:1.25rem}.top-0{top:0}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.mx-2{margin-left:.5rem;margin-right:.5rem}.mx-auto{margin-left:auto;margin-right:auto}.my-10{margin-top:2.5rem;margin-bottom:2.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-14{margin-top:3.5rem}.mt-2{margin-top:.5rem}.mt-20{margin-top:5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-full{height:100%}.min-h-\[200px\]{min-height:200px}.min-h-full{min-height:100%}.w-full{width:100%}.min-w-0{min-width:0}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.flex-shrink-0{flex-shrink:0}.shrink{flex-shrink:1}.-translate-x-1{--tw-translate-x:-0.25rem}.-translate-x-1,.-translate-x-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-1\/2{--tw-translate-x:-50%}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-start{justify-content:flex-start}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-2{row-gap:.5rem}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.text-wrap{text-wrap:wrap}.rounded{border-radius:.25rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-\[\#1A1A1A\]\/25{border-color:rgba(26,26,26,.25)}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0/var(--tw-border-opacity,1))}.border-black\/10{border-color:rgba(0,0,0,.1)}.bg-\[\#0E0C0A\]{--tw-bg-opacity:1;background-color:rgb(14 12 10/var(--tw-bg-opacity,1))}.bg-\[\#F4EFE6\]{--tw-bg-opacity:1;background-color:rgb(244 239 230/var(--tw-bg-opacity,1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.p-4{padding:1rem}.p-8{padding:2rem}.px-16{padding-left:4rem;padding-right:4rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-10{padding-bottom:2.5rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pl-6{padding-left:1.5rem}.pt-3{padding-top:.75rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.uppercase{text-transform:uppercase}.italic{font-style:italic}.ordinal{--tw-ordinal:ordinal;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.18em\]{letter-spacing:.18em}.tracking-\[0\.22em\]{letter-spacing:.22em}.tracking-\[0\.25em\]{letter-spacing:.25em}.tracking-\[0\.3em\]{letter-spacing:.3em}.tracking-tight{letter-spacing:-.025em}.tracking-widest{letter-spacing:.1em}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-25{opacity:.25}.opacity-30{opacity:.3}.opacity-40{opacity:.4}.opacity-45{opacity:.45}.opacity-50{opacity:.5}.opacity-55{opacity:.55}.opacity-60{opacity:.6}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.sepia{--tw-sepia:sepia(100%)}.filter,.sepia{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-500{transition-duration:.5s}.duration-700{transition-duration:.7s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.hover\:bg-black\/5:hover{background-color:rgba(0,0,0,.05)}.hover\:opacity-100:hover{opacity:1}@media (min-width:640px){.sm\:mb-12{margin-bottom:3rem}.sm\:mb-4{margin-bottom:1rem}.sm\:mb-5{margin-bottom:1.25rem}.sm\:mt-6{margin-top:1.5rem}.sm\:gap-2{gap:.5rem}.sm\:gap-3{gap:.75rem}.sm\:gap-4{gap:1rem}.sm\:gap-5{gap:1.25rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:pb-10{padding-bottom:2.5rem}.sm\:pb-16{padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[12px\]{font-size:12px}.sm\:text-\[13px\]{font-size:13px}.sm\:text-\[14px\]{font-size:14px}.sm\:text-\[15px\]{font-size:15px}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:gap-5{gap:1.25rem}.md\:p-10{padding:2.5rem}.md\:px-8{padding-left:2rem;padding-right:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-\[15px\]{font-size:15px}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:1280px){.xl\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}}</style><!-- /tw -->
+<style id="tw">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.invisible{visibility:hidden}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.bottom-5{bottom:1.25rem}.bottom-6{bottom:1.5rem}.bottom-8{bottom:2rem}.left-0{left:0}.left-1{left:.25rem}.left-1\/2{left:50%}.left-6{left:1.5rem}.right-0{right:0}.right-5{right:1.25rem}.top-0{top:0}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.mx-2{margin-left:.5rem;margin-right:.5rem}.mx-auto{margin-left:auto;margin-right:auto}.my-10{margin-top:2.5rem;margin-bottom:2.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-12{margin-top:3rem}.mt-14{margin-top:3.5rem}.mt-2{margin-top:.5rem}.mt-20{margin-top:5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-full{height:100%}.min-h-\[200px\]{min-height:200px}.min-h-full{min-height:100%}.w-full{width:100%}.min-w-0{min-width:0}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.flex-shrink-0{flex-shrink:0}.shrink{flex-shrink:1}.grow{flex-grow:1}.-translate-x-1{--tw-translate-x:-0.25rem}.-translate-x-1,.-translate-x-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-1\/2{--tw-translate-x:-50%}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize{resize:both}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-start{justify-content:flex-start}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-2{row-gap:.5rem}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.text-wrap{text-wrap:wrap}.rounded{border-radius:.25rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-\[\#1A1A1A\]\/25{border-color:rgba(26,26,26,.25)}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0/var(--tw-border-opacity,1))}.border-black\/10{border-color:rgba(0,0,0,.1)}.bg-\[\#0E0C0A\]{--tw-bg-opacity:1;background-color:rgb(14 12 10/var(--tw-bg-opacity,1))}.bg-\[\#F4EFE6\]{--tw-bg-opacity:1;background-color:rgb(244 239 230/var(--tw-bg-opacity,1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.p-4{padding:1rem}.p-8{padding:2rem}.px-16{padding-left:4rem;padding-right:4rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-10{padding-bottom:2.5rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pl-6{padding-left:1.5rem}.pt-3{padding-top:.75rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.uppercase{text-transform:uppercase}.italic{font-style:italic}.ordinal{--tw-ordinal:ordinal;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-\[0\.18em\]{letter-spacing:.18em}.tracking-\[0\.22em\]{letter-spacing:.22em}.tracking-\[0\.25em\]{letter-spacing:.25em}.tracking-\[0\.3em\]{letter-spacing:.3em}.tracking-tight{letter-spacing:-.025em}.tracking-widest{letter-spacing:.1em}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-25{opacity:.25}.opacity-30{opacity:.3}.opacity-40{opacity:.4}.opacity-45{opacity:.45}.opacity-50{opacity:.5}.opacity-55{opacity:.55}.opacity-60{opacity:.6}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.sepia{--tw-sepia:sepia(100%)}.filter,.sepia{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-500{transition-duration:.5s}.duration-700{transition-duration:.7s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.hover\:bg-black\/5:hover{background-color:rgba(0,0,0,.05)}.hover\:opacity-100:hover{opacity:1}@media (min-width:640px){.sm\:mb-12{margin-bottom:3rem}.sm\:mb-4{margin-bottom:1rem}.sm\:mb-5{margin-bottom:1.25rem}.sm\:mt-6{margin-top:1.5rem}.sm\:gap-2{gap:.5rem}.sm\:gap-3{gap:.75rem}.sm\:gap-4{gap:1rem}.sm\:gap-5{gap:1.25rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:pb-10{padding-bottom:2.5rem}.sm\:pb-16{padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[12px\]{font-size:12px}.sm\:text-\[13px\]{font-size:13px}.sm\:text-\[14px\]{font-size:14px}.sm\:text-\[15px\]{font-size:15px}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:gap-5{gap:1.25rem}.md\:p-10{padding:2.5rem}.md\:px-8{padding-left:2rem;padding-right:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-\[15px\]{font-size:15px}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:1280px){.xl\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}}</style><!-- /tw -->
 <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -60,8 +69,12 @@
     --ink: #1A1A1A;
     --ink-soft: #2A2620;
     --ink-faint: rgba(26, 26, 26, 0.08);
-    --ink-mid: rgba(26, 26, 26, 0.4);
-    --gold: #B89456;
+    --gold: #B89456;           /* ornament only */
+    --gold-text: #806127;      /* gold that has to be read: 5:1 on paper */
+    --sat: env(safe-area-inset-top, 0px);
+    --sar: env(safe-area-inset-right, 0px);
+    --sab: env(safe-area-inset-bottom, 0px);
+    --sal: env(safe-area-inset-left, 0px);
     --entropy: 0;
     --breath-period: 6.667s;
     --box-period: 16s;
@@ -116,7 +129,7 @@
     animation: bleedIn 800ms cubic-bezier(.25,.46,.45,.94) forwards;
   }
   @keyframes bleedIn { to { opacity: 1; filter: blur(0); } }
-  .bleed-char.golden { color: var(--gold); }
+  .bleed-char.golden { color: var(--gold-text); }
   .chrome-btn {
     background: transparent; border: 1px solid currentColor;
     color: inherit; padding: 11px 18px;
@@ -189,9 +202,9 @@
   /* Phone (≤ 767px) — even more compact, larger touch targets */
   @media (max-width: 767px) {
     .chrome-btn { padding: 13px 18px; min-height: 44px; font-size: 11px; }
-    .duration-pill { padding: 10px 16px; min-height: 40px; font-size: 10px; }
+    .duration-pill { padding: 10px 16px; min-height: 44px; font-size: 10px; }
     .pace-card { padding: 8px 6px; min-height: 52px; }
-    .info-dot, .return-dot { width: 40px; height: 40px; }
+    .info-dot, .return-dot { width: 44px; height: 44px; }
     /* Tighter portal hero on phone */
     #portal-title { font-size: 2.5rem; }
   }
@@ -221,7 +234,6 @@
      when a parenthetical doesn't fit, the break happens BEFORE the "（". */
   html.l-cjk .pitch,
   html.l-cjk #info-modal-body-primary,
-  html.l-cjk #info-modal-body-secondary,
   html.l-cjk #info-modal-recommend,
   html.l-cjk .portal-footer p,
   html.l-cjk .lang-serif {
@@ -247,22 +259,25 @@
   }
   .modal-backdrop {
     position: fixed; inset: 0; z-index: 100;
-    background: rgba(18, 16, 12, 0.55);
-    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    background: rgba(18, 16, 12, 0.8);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
     animation: modalFade .7s ease both;
     display: flex; align-items: center; justify-content: center;
-    padding: 24px; overflow-y: auto;
+    padding: calc(24px + var(--sat)) calc(24px + var(--sar)) calc(24px + var(--sab)) calc(24px + var(--sal)); overflow-y: auto;
   }
-  @keyframes modalFade { from { opacity: 0; } to { opacity: 1; } }
+  /* only the shade fades in; the card is solid from its first frame */
+  @keyframes modalFade { from { background-color: rgba(18, 16, 12, 0); } }
   .modal-card {
     background: var(--cream); color: var(--ink);
     border-radius: 0; border: 1px solid rgba(26,26,26,0.1);
     box-shadow: 0 40px 120px -40px rgba(0,0,0,0.6);
     animation: modalRise .9s cubic-bezier(.2,.7,.2,1) both;
     max-width: 540px; width: 100%;
-    max-height: 90vh; overflow-y: auto;
+    max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px - var(--sat) - var(--sab)); overflow-y: auto;
   }
-  @keyframes modalRise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  /* moves but never fades by itself: a see-through card let the room's words
+     run through its own */
+  @keyframes modalRise { from { transform: translateY(28px); } to { transform: none; } }
   .duration-pill {
     color: rgba(244,239,230,0.55);
     border: 1px solid rgba(244,239,230,0.18);
@@ -276,13 +291,13 @@
   .duration-pill.active { color: var(--cream); border-color: rgba(244,239,230,0.7); background: rgba(255,255,255,0.04); }
   /* Light-background variant for Hoko's cream room */
   #hokou .duration-pill {
-    color: rgba(26,26,26,0.55);
+    color: rgba(26,26,26,0.68);
     border-color: rgba(26,26,26,0.20);
   }
   #hokou .duration-pill:hover { color: rgba(26,26,26,0.95); border-color: rgba(26,26,26,0.42); }
   #hokou .duration-pill.active { color: var(--ink); border-color: rgba(26,26,26,0.7); background: rgba(0,0,0,0.04); }
   #tsubomi .duration-pill {
-    color: rgba(26,26,26,0.5);
+    color: rgba(26,26,26,0.68);
     border-color: rgba(26,26,26,0.18);
     padding: 8px 14px; min-height: 36px;
     font-size: 11px;
@@ -461,7 +476,7 @@
     border-bottom: 1px solid rgba(26,26,26,0.25);
     padding: 11px 4px; font: inherit; color: inherit;
     width: 100%; outline: none;
-    font-size: 15px; letter-spacing: 0.02em; text-align: center;
+    font-size: 16px; letter-spacing: 0.02em; text-align: center;
   }
   .kizuna-input:focus { border-bottom-color: rgba(26,26,26,0.7); }
   .kizuna-input::placeholder { color: rgba(26,26,26,0.35); font-style: italic; }
@@ -680,11 +695,10 @@ body.room-dark .calm-slider::-moz-range-thumb { background: rgba(244,239,230,0.9
   background: var(--cream); border: 1px solid rgba(26,26,26,0.12);
   box-shadow: 0 18px 50px -24px rgba(0,0,0,0.45);
   padding: 6px 0; display: flex; flex-direction: column;
-  animation: modalFade .35s ease both;
 }
 .lang-opt {
   background: transparent; border: 0; text-align: left; padding: 10px 18px;
-  color: var(--ink); font-size: 14px; opacity: 0.55; cursor: pointer;
+  color: var(--ink); font-size: 14px; opacity: 0.72; min-height: 44px; cursor: pointer;
   font-family: 'EB Garamond', Georgia, serif; letter-spacing: 0.04em;
   transition: opacity .3s ease, background .3s ease;
 }
@@ -712,12 +726,12 @@ html.l-cjk .ink-preview { writing-mode: vertical-rl; font-size: 15px; line-heigh
 .season-line {
   display: inline-flex; flex-direction: column; align-items: center; gap: 4px;
   background: transparent; border: 0; padding: 6px 10px; cursor: pointer;
-  color: var(--ink); opacity: 0.62; transition: opacity .5s ease;
+  color: var(--ink); opacity: 0.75; transition: opacity .5s ease;
 }
 .season-line:hover { opacity: 0.95; }
 .season-line .s-kanji { font-family: var(--cjk-serif); font-size: 15px; letter-spacing: 0.32em; }
 .season-line .s-kanji .s-gold { color: var(--gold); }
-.season-line .s-sub { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 13px; opacity: 0.75; letter-spacing: 0.02em; }
+.season-line .s-sub { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 13px; opacity: 0.9; letter-spacing: 0.02em; }
 html.l-cjk .season-line .s-sub { font-family: var(--cjk-serif); font-style: normal; font-size: 12px; letter-spacing: 0.1em; }
 .first-hint, .guide-link {
   background: transparent; border: 0; border-bottom: 1px solid rgba(26,26,26,0.22);
@@ -740,7 +754,7 @@ html.l-latin .guide-page .g-lede { font-style: italic; font-size: 19px; line-hei
 .guide-page .g-toc a { color: var(--ink); text-decoration: none; font-size: 13px; opacity: 0.55; }
 .guide-page .g-toc a:hover { opacity: 1; }
 .guide-page section.g-sec { margin-top: 64px; scroll-margin-top: 72px; }
-.guide-page .g-num { font-family: var(--cjk-serif); color: var(--gold); font-size: 14px; letter-spacing: 0.3em; }
+.guide-page .g-num { font-family: var(--cjk-serif); color: var(--gold-text); font-size: 14px; letter-spacing: 0.3em; }
 .guide-page h2 { font-size: 26px; font-weight: 400; margin: 6px 0 18px; line-height: 1.3; }
 .guide-page p, .guide-page li { font-size: 15.5px; line-height: 1.95; color: var(--ink-soft); }
 html.l-latin .guide-page p, html.l-latin .guide-page li { font-family: 'EB Garamond', Georgia, serif; font-size: 18px; line-height: 1.65; }
@@ -825,7 +839,7 @@ html.l-cjk .pace-card .lang-serif { white-space: nowrap; font-size: clamp(11px, 
 html.l-latin .archive-save { font-family: 'EB Garamond', Georgia, serif; font-size: 16px; }
 @media (max-width: 480px) {
   .modal-card.p-8 { padding: 26px 20px !important; }
-  .modal-backdrop { padding: 16px; }
+  .modal-backdrop { padding: calc(16px + var(--sat)) 16px calc(16px + var(--sab)); }
 }
 
 /* Phrase-aware line breaking for Japanese & Chinese (see Phrase in JS):
@@ -880,6 +894,24 @@ p.lang-serif, [data-i18n="hokou_pitch"], .wick-subnote { text-wrap: balance; }
 }
 body.on-paper #top-chrome::before { opacity: 1; }
 
+/* Finger-sized targets in the bar; the slider's line stays hair-thin
+   inside a 44px strip that can actually be caught. */
+#top-chrome { padding-top: 12px; padding-bottom: 12px; margin-top: var(--sat); }
+#top-chrome::before { top: calc(-1 * var(--sat)); }
+#top-chrome .chrome-btn-minimal { min-width: 44px; min-height: 44px; }
+#top-chrome .calm-slider {
+  height: 44px; border-radius: 0;
+  background: linear-gradient(rgba(26,26,26,0.16), rgba(26,26,26,0.16)) center / 100% 3px no-repeat;
+}
+body.room-dark #top-chrome .calm-slider { background-image: linear-gradient(rgba(244,239,230,0.24), rgba(244,239,230,0.24)); }
+
+/* Keep clear of the notch and the home bar (zero on every other screen) */
+#portal, #guide, #ink-scroll { padding-top: var(--sat); padding-bottom: var(--sab); }
+.return-dot, .info-dot, #ink-count, #kiz-breath-dot, #kiz-top, #tsu-top, #wick-idle, #hokou-idle { margin-top: var(--sat); }
+.return-dot, #veil-counter { margin-left: var(--sal); }
+.info-dot, #wick-stop-btn { margin-right: var(--sar); }
+#veil > .bottom-6, #veil > .inset-x-0, #inkbleed > .bottom-5, #wick-idle, #wick-burning, #wick-stop-btn, #kiz-bottom, #tsu-bottom, #hokou-idle, #stay-whisper { margin-bottom: var(--sab); }
+
 /* Calm technology: honour reduced-motion requests */
 @media (prefers-reduced-motion: reduce) {
   .screen.entering, .fade-in, .modal-card, .modal-backdrop { animation: none !important; }
@@ -917,6 +949,9 @@ body.on-paper #top-chrome::before { opacity: 1; }
   </div>
 </div>
 
+<noscript><p style="position:relative;z-index:90;max-width:32em;margin:20vh auto;padding:0 24px;font-family:Georgia,serif;line-height:1.7">Dopamirage needs JavaScript to open its rooms.<br>この場所をひらくには、JavaScript を有効にしてください。</p></noscript>
+
+<main>
 <section id="portal" class="screen overflow-y-auto hide-scrollbar">
   <div class="min-h-full flex flex-col items-center justify-center px-4 sm:px-6 pb-10 sm:pb-16" style="padding-top: 96px;">
     <div class="portal-header text-center mb-8 sm:mb-12 fade-in">
@@ -1038,10 +1073,10 @@ body.on-paper #top-chrome::before { opacity: 1; }
   <canvas id="wick-canvas" class="absolute inset-0 w-full h-full block"></canvas>
   <div id="wick-idle" class="absolute inset-x-0 bottom-0 pb-10 px-4 sm:px-6 flex flex-col items-center justify-start gap-4 sm:gap-5 z-10 overflow-y-auto hide-scrollbar" style="top: 112px;">
     <div class="flex-1" aria-hidden="true"></div>
-    <!-- Mode tabs: Burn vs Pomodoro -->
+    <!-- Mode tabs: burn vs focus · rest -->
     <div class="flex gap-1 mb-1" style="color: rgba(244,239,230,0.7);">
       <button id="wick-tab-burn" class="duration-pill active" data-i18n="wick_tab_burn">burn</button>
-      <button id="wick-tab-pomo" class="duration-pill" data-i18n="wick_tab_pomo">pomodoro</button>
+      <button id="wick-tab-pomo" class="duration-pill" data-i18n="wick_tab_pomo">focus · rest</button>
     </div>
     <!-- Burn mode controls (preset durations + custom HH:MM input) -->
     <div id="wick-mode-burn" class="text-center">
@@ -1065,7 +1100,7 @@ body.on-paper #top-chrome::before { opacity: 1; }
         </div>
       </div>
     </div>
-    <!-- Pomodoro mode controls (custom intervals) -->
+    <!-- Focus · rest controls (custom intervals) -->
     <div id="wick-mode-pomo" class="text-center hidden">
       <div class="font-mono-cap text-[13px] mb-4" style="color: rgba(244,239,230,0.7);" data-i18n="wick_pomo_set">work · break · cycles</div>
       <div class="flex flex-wrap items-end justify-center gap-3 max-w-xl">
@@ -1101,7 +1136,7 @@ body.on-paper #top-chrome::before { opacity: 1; }
     <div class="wick-subnote lang-serif italic mt-1" style="color: rgba(244,239,230,0.7);" data-i18n="wick_subnote">runs in the background · safe to close tab</div>
   </div>
   <!-- Extinguish control — bottom-right corner, clearly labeled "extinguish · hold 4s".
-       Hidden when idle. 4-second hold required (ADHD impulse buffer). -->
+       Hidden when idle. 4-second hold required (so it is never put out by accident). -->
   <button id="wick-stop-btn" class="hidden absolute bottom-6 right-5 z-20 wick-extinguish-btn">
     <div class="wick-extinguish-ring">
       <svg width="56" height="56" viewBox="0 0 56 56" style="display: block;">
@@ -1276,12 +1311,13 @@ body.on-paper #top-chrome::before { opacity: 1; }
   <button type="button" class="return-dot" data-return aria-label="back to the rooms / 入口へ戻る"><span class="core"></span></button>
 </section>
 
+</main>
+
 <div id="info-modal" class="modal-backdrop hidden">
   <div class="modal-card p-8 md:p-10">
     <div class="font-mono-cap text-[13px] opacity-70 mb-3" data-i18n="info_eyebrow">i · the mechanism</div>
     <div class="lang-serif text-2xl md:text-3xl mb-6 leading-tight" id="info-modal-title"></div>
     <div class="lang-serif text-base leading-relaxed mb-6" id="info-modal-body-primary"></div>
-    <div class="text-sm leading-relaxed opacity-70 mb-7" id="info-modal-body-secondary" style="font-family: 'Noto Serif JP', serif;"></div>
     <div class="font-mono-cap text-[13px] opacity-70 mb-2" data-i18n="info_recommend">recommended usage</div>
     <div class="lang-serif italic text-sm opacity-70 mb-7" id="info-modal-recommend"></div>
     <button id="close-info" class="chrome-btn w-full" style="color: var(--ink);" data-i18n="close">close</button>
@@ -1302,7 +1338,7 @@ body.on-paper #top-chrome::before { opacity: 1; }
 </div>
 
 <div id="archive-modal" class="modal-backdrop hidden">
-  <div class="modal-card p-8 md:p-10 my-10" style="max-width: 720px;">
+  <div class="modal-card p-8 md:p-10" style="max-width: 720px;">
     <div class="flex items-start justify-between mb-7 gap-4">
       <div class="min-w-0 flex-1">
         <div class="font-mono-cap text-[13px] opacity-70 mb-2" data-i18n="archive_eyebrow">your sessions</div>
@@ -1327,7 +1363,7 @@ body.on-paper #top-chrome::before { opacity: 1; }
       <div class="flex flex-wrap justify-center gap-2">
         <button id="archive-export" type="button" class="chrome-btn" style="color: var(--ink);" data-i18n="archive_export">export</button>
         <button id="archive-import" type="button" class="chrome-btn" style="color: var(--ink);" data-i18n="archive_import">import</button>
-        <button id="archive-forget" type="button" class="chrome-btn" style="color: var(--ink); opacity:.4;" data-i18n="archive_forget">forget all</button>
+        <button id="archive-forget" type="button" class="chrome-btn" style="color: var(--ink); opacity:.7;" data-i18n="archive_forget">forget all</button>
       </div>
       <input id="archive-import-file" type="file" accept="application/json,.json" class="hidden" />
       <div class="lang-serif italic text-[13px] opacity-70 mt-3" data-i18n="archive_backup_note">Your marks live only in this browser.</div>
@@ -1783,7 +1819,7 @@ const I18N = {
        Dopamirage's gentle voice (no clinical/legalese phrasing). */
     portal_disclaimer: {
       en: 'This is only a small quiet room. If something heavier is sitting in you, please let someone trained reach for it with you. A doctor or a counsellor near you.',
-      ja: 'ここは、ささやかな静かな部屋にすぎません。心がほんとうに重いときは、どうか、訓練された人にいっしょに手を伸ばしてもらってください。お医者さん、カウンセラー、お近くの相談窓口を。', es: "Esto es solo una pequeña habitación tranquila. Si algo más pesado se ha instalado en ti, deja que alguien preparado te acompañe: un médico o un terapeuta cerca de ti.", pt: "Isto é apenas um pequeno quarto silencioso. Se algo mais pesado se instalou em ti, deixa que alguém preparado te acompanhe: um médico ou um terapeuta perto de ti.", zh: "这里只是一个小小的安静房间。如果有更沉重的东西压在心上，请让受过训练的人陪你一起面对——身边的医生、心理咨询师或求助热线。" },
+      ja: 'ここは、ささやかな静かな部屋にすぎません。心がほんとうにつらいときは、ひとりで抱えずに、お医者さんやカウンセラー、お近くの相談窓口に話してみてください。', es: "Esto es solo una pequeña habitación tranquila. Si algo más pesado se ha instalado en ti, deja que alguien preparado te acompañe: un médico o un terapeuta cerca de ti.", pt: "Isto é apenas um pequeno quarto silencioso. Se algo mais pesado se instalou em ti, deixa que alguém preparado te acompanhe: um médico ou um terapeuta perto de ti.", zh: "这里只是一个小小的安静房间。如果有更沉重的东西压在心上，请让受过训练的人陪你一起面对——身边的医生、心理咨询师或求助热线。" },
     mode_veil_name:    { en: 'Veil', ja: 'Veil' },
     mode_veil_pitch:   { en: 'A field of light that answers stillness.', ja: 'じっとしているほど、応えてくる光の部屋。', es: "Un campo de luz que responde a la quietud.", pt: "Um campo de luz que responde à quietude.", zh: "越是静止，越会回应你的一片光。" },
     mode_ink_name:     { en: 'Inkbleed', ja: 'Inkbleed' },
@@ -1793,7 +1829,7 @@ const I18N = {
     mode_kiz_name:     { en: 'Kizuna', ja: 'Kizuna' },
     mode_kiz_pitch: { en: "Quiet words from those who came before, one by one.", ja: "昔の誰かが残した言葉が、ひとつずつ訪れる。", es: "Palabras tranquilas de quienes vinieron antes, una a una.", pt: "Palavras calmas de quem veio antes, uma a uma.", zh: "前人留下的安静话语，一句一句地来。" },
     mode_tsu_name:     { en: 'Tsubomi', ja: 'Tsubomi' },
-    mode_tsu_pitch:    { en: 'Light moves; breathe with the ring.', ja: '光が往復する。リングに合わせて呼吸する。', es: "La luz se mueve; respira con el anillo.", pt: "A luz se move; respira com o anel.", zh: "光左右往返；随圆环呼吸。" },
+    mode_tsu_pitch:    { en: 'Light moves; breathe with the ring.', ja: '光が往復する。リングに合わせて呼吸する。', es: "La luz se mueve; respira con el anillo.", pt: "A luz move-se; respira com o anel.", zh: "光左右往返；随圆环呼吸。" },
     veil_stillness: { en: 'stillness', ja: '静止時間', es: "quietud", pt: "quietude", zh: "静止" },
     veil_fold:      { en: 'end session', ja: 'セッションを終了', es: "terminar", pt: "terminar", zh: "结束" },
     ink_close:      { en: 'end session', ja: 'セッションを終了', es: "terminar", pt: "terminar", zh: "结束" },
@@ -1924,11 +1960,11 @@ const I18N = {
     info_kiz_rec: { en: "No need to do anything in particular. Watch them go by. Touch a bloom, or empty space.", ja: "特に何かをする必要はありません。流れるのを眺めるだけで構いません。言葉の輪や、何もない所に触れても。", es: "No hace falta hacer nada. Míralas pasar. Toca una flor, o el espacio vacío.", pt: "Não é preciso fazer nada. Vê-as passar. Toca numa flor, ou no espaço vazio.", zh: "不必做什么。看着它们经过就好。可以轻触花朵，或空白处。" },
 
     info_tsu_title:  { en: 'About this room', ja: 'この部屋について', es: "Sobre esta habitación", pt: "Sobre este quarto", zh: "关于这个房间" },
-    info_tsu_body_en: "A point of light travels left and right while the ring breathes in four even counts — in, hold, out, hold. This pattern is often called box breathing, a simple paced-breathing exercise many people use to steady themselves. The side-to-side eye movement borrows an idea from bilateral techniques such as those used in EMDR therapy, but this room is not therapy and doesn't treat anything. Follow along only as far as feels comfortable; tapping on each turn is optional and missing the beat does no harm.",
-    info_tsu_body_ja: "光の点が左右に往復し、中央の輪が四つの等しい拍で呼吸します——吸う・止める・吐く・止める。この型は「ボックス呼吸」と呼ばれ、気持ちを落ち着けるために多くの人が使う、簡単な呼吸の練習です。左右の眼球運動は、EMDR などの療法で使われる「両側性」の考え方を参考にしていますが、この部屋は療法ではなく、何かを治すものでもありません。心地よいと感じる範囲でだけ、ついてきてください。拍に合わせたタップは任意で、外しても何も起きません。",
-    info_tsu_body_es: "Un punto de luz va de izquierda a derecha mientras el anillo respira en cuatro tiempos iguales: inhala, sostén, exhala, sostén. Este patrón suele llamarse respiración cuadrada, un ejercicio sencillo de respiración pausada que mucha gente usa para serenarse. El movimiento lateral de los ojos toma una idea de técnicas bilaterales como las que se usan en la terapia EMDR, pero esta habitación no es una terapia ni trata nada. Sigue el ritmo solo mientras te resulte cómodo; tocar en cada cambio es opcional y fallar no tiene consecuencias.",
-    info_tsu_body_pt: "Um ponto de luz vai da esquerda para a direita enquanto o anel respira em quatro tempos iguais: inspira, segura, expira, segura. Este padrão costuma chamar-se respiração quadrada, um exercício simples de respiração pausada que muitas pessoas usam para se acalmar. O movimento lateral dos olhos inspira-se em técnicas bilaterais como as usadas na terapia EMDR, mas este quarto não é terapia nem trata nada. Acompanha apenas enquanto te for confortável; tocar em cada mudança é opcional e falhar não tem consequências.",
-    info_tsu_body_zh: "一个光点左右往返，中央的圆环以四个相等的节拍呼吸——吸气、屏息、呼气、屏息。这种方式常被称为「箱式呼吸」，是许多人用来让自己平静下来的简单呼吸练习。左右的眼球运动借鉴了 EMDR 等疗法中使用的「双侧刺激」思路，但这个房间不是疗法，也不治疗任何疾病。只在感觉舒适的范围内跟随即可；在转换时轻触屏幕是可选的，错过节拍也没有任何影响。",
+    info_tsu_body_en: "A point of light travels left and right while the ring breathes in four even counts — in, hold, out, hold. This pattern is often called box breathing, a simple paced-breathing exercise many people use to steady themselves. The side-to-side light is simply something slow for the eyes to follow; this room is not therapy and doesn't treat anything. Follow along only as far as feels comfortable; tapping on each turn is optional and missing the beat does no harm.",
+    info_tsu_body_ja: "光の点が左右に往復し、中央の輪が四つの等しい拍で呼吸します——吸う・止める・吐く・止める。この型は「ボックス呼吸」と呼ばれ、気持ちを落ち着けるために多くの人が使う、簡単な呼吸の練習です。左右に動く光は、目でゆっくり追うためのものです。この部屋は療法ではなく、何かを治すものでもありません。心地よいと感じる範囲でだけ、ついてきてください。拍に合わせたタップは任意で、外しても何も起きません。",
+    info_tsu_body_es: "Un punto de luz va de izquierda a derecha mientras el anillo respira en cuatro tiempos iguales: inhala, sostén, exhala, sostén. Este patrón suele llamarse respiración cuadrada, un ejercicio sencillo de respiración pausada que mucha gente usa para serenarse. La luz que va de lado a lado es solo algo lento que seguir con la mirada; esta habitación no es una terapia ni trata nada. Sigue el ritmo solo mientras te resulte cómodo; tocar en cada cambio es opcional y fallar no tiene consecuencias.",
+    info_tsu_body_pt: "Um ponto de luz vai da esquerda para a direita enquanto o anel respira em quatro tempos iguais: inspira, segura, expira, segura. Este padrão costuma chamar-se respiração quadrada, um exercício simples de respiração pausada que muitas pessoas usam para se acalmar. A luz que vai de um lado ao outro é apenas algo lento para seguir com o olhar; este quarto não é terapia nem trata nada. Acompanha apenas enquanto te for confortável; tocar em cada mudança é opcional e falhar não tem consequências.",
+    info_tsu_body_zh: "一个光点左右往返，中央的圆环以四个相等的节拍呼吸——吸气、屏息、呼气、屏息。这种方式常被称为「箱式呼吸」，是许多人用来让自己平静下来的简单呼吸练习。左右移动的光，只是让目光慢慢跟随的东西；这个房间不是疗法，也不治疗任何疾病。只在感觉舒适的范围内跟随即可；在转换时轻触屏幕是可选的，错过节拍也没有任何影响。",
     info_tsu_rec:    { en: 'Follow the light with your eyes. Breathe with the ring if you want to.', ja: '視線で光を追います。呼吸を合わせるかどうかは、自由です。', es: "Sigue la luz con la mirada. Respira con el anillo si quieres.", pt: "Segue a luz com o olhar. Respira com o anel, se quiseres.", zh: "用目光追随光。想的话，就随圆环呼吸。" }
   },
 
@@ -2047,10 +2083,8 @@ const I18N = {
 "Nada es bueno ni malo;\nes el pensamiento el que lo hace así.\n— William Shakespeare",
 "Sin prisa,\npero sin pausa.\n— Johann Wolfgang von Goethe",
 "Me fui a los bosques\nporque quería vivir deliberadamente.\n— Henry David Thoreau",
-"Sé paciente con todo lo que está sin resolver\nen tu corazón.\n— Rainer Maria Rilke",
 "Haz cada cosa de tu vida\ncomo si fuera la última.\n— Marco Aurelio",
 "Todo lo excelente\nes tan difícil como raro.\n— Baruch Spinoza",
-"Despacio, que tengo prisa.\n— Refrán"
   ],
   kizunaPT: [
 "Não tenho medo das tempestades,\nestou a aprender a conduzir o meu barco.\n— Louisa May Alcott",
@@ -2078,7 +2112,6 @@ const I18N = {
 "Nada é bom ou mau;\né o pensamento que o torna assim.\n— William Shakespeare",
 "Sem pressa,\nmas sem pausa.\n— Johann Wolfgang von Goethe",
 "Fui para os bosques\nporque queria viver deliberadamente.\n— Henry David Thoreau",
-"Tem paciência com tudo o que está por resolver\nno teu coração.\n— Rainer Maria Rilke",
 "Faz cada coisa da tua vida\ncomo se fosse a última.\n— Marco Aurélio",
 "Tudo o que é excelente\né tão difícil como raro.\n— Baruch Espinosa",
 "Devagar se vai ao longe.\n— Provérbio"
@@ -2134,7 +2167,7 @@ const I18N = {
 "It is not that we have a short time to live,\nbut that we waste a lot of it.\n— Seneca",
 "If you want to be a writer,\nwrite.\n— Epictetus",
 "No man ever steps\nin the same river twice.\n— Heraclitus",
-"I think,\ntherefore I am.\n— Rene Descartes",
+"I think,\ntherefore I am.\n— René Descartes",
 "Every man takes the limits of his own field of vision\nfor the limits of the world.\n— Arthur Schopenhauer",
 "Brave is not only the one who defeats enemies,\nbut the one who masters pleasures.\n— Democritus",
 "Even while they teach,\nmen learn.\n— Seneca",
@@ -2143,8 +2176,8 @@ const I18N = {
 "There is no retreat more quiet,\nmore free of trouble, than one's own soul.\n— Marcus Aurelius",
 "The present moment is the only thing\nof which anyone can be deprived.\n— Marcus Aurelius",
 "Muddy water, let stand,\nbecomes clear.\n— Lao Tzu",
-"The months and days\nare travellers of a hundred ages.\n— Matsuo Basho",
-"Do not seek to follow in the footsteps of the men of old;\nseek what they sought.\n— Matsuo Basho",
+"The months and days\nare travellers of a hundred ages.\n— Matsuo Bashō",
+"Do not seek to follow in the footsteps of the men of old;\nseek what they sought.\n— Matsuo Bashō",
 "Let perceiving be strong and looking be light;\nsee far things as if near, and near things as if far.\n— Miyamoto Musashi",
 "Water is the softest thing,\nyet it can penetrate mountains and earth.\n— Lao Tzu",
 "To know that you do not know\nis the best.\n— Lao Tzu",
@@ -2161,16 +2194,15 @@ const I18N = {
 "To succeed in life, you need two things:\nignorance and confidence.\n— Mark Twain",
 "To study Buddhism\nis to study the self.\n— Dogen Zenji",
 "To study the self\nis to forget the self.\n— Dogen Zenji",
-"Three things cannot be long hidden:\nthe sun, the moon, and the truth.\n— Buddha",
+"Three things shine in the open, never hidden:\nthe moon, the sun, and the teaching.\n— Buddha",
 "What is the sound\nof one hand clapping?\n— Hakuin Ekaku",
 "The river flows on without end,\nyet it is never the same water.\n— Kamo no Chomei",
-"The years that come and go\nare travellers too.\n— Matsuo Basho",
 "The perfect man uses his mind like a mirror.\nIt grasps nothing; it refuses nothing.\n— Zhuangzi",
 "I dreamed I was a butterfly, flitting around in the sky...\nNow I do not know whether I was then a man dreaming I was a butterfly,\nor whether I am now a butterfly, dreaming I am a man.\n— Zhuangzi",
 "A journey of a thousand miles\nbegins beneath the feet.\n— Lao Tzu",
 "To see what is right and not do it\nis a lack of courage.\n— Confucius",
-"Your pain is the breaking of the shell\nthat encloses your understanding.\n— Khalil Gibran",
-"The deeper that sorrow carves into your being,\nthe more joy you can contain.\n— Khalil Gibran",
+"Your pain is the breaking of the shell\nthat encloses your understanding.\n— Kahlil Gibran",
+"The deeper that sorrow carves into your being,\nthe more joy you can contain.\n— Kahlil Gibran",
 "I am not afraid of storms,\nfor I am learning how to sail my ship.\n— Louisa May Alcott",
 "Under the blossoms' shade,\nno one is quite a stranger.\n— Kobayashi Issa",
 "As long as there is life,\nthere is hope.\n— Marcus Tullius Cicero",
@@ -2198,19 +2230,18 @@ const I18N = {
 "Even when laws have been written down,\nthey ought not always to remain unaltered.\n— Aristotle",
 "Beauty is the gift\nof God.\n— Aristotle",
 "The educated differ from the uneducated\nas much as the living differ from the dead.\n— Aristotle",
-"All that we are\nis the result of what we have thought.\n— Buddha",
-"Health is the greatest gift,\ncontentment the greatest wealth, faithfulness the best relationship.\n— Buddha",
-"Better than a thousand hollow words\nis one word that brings peace.\n— Buddha",
-"However many holy words you read,\nhowever many you speak, what good will they do you if you do not act upon them?\n— Buddha",
-"Drop by drop\nis the water pot filled.\n— Buddha",
+"Mind goes before all things;\nmind leads them, and by mind they are made.\n— Buddha",
+"Health is the highest gain, contentment the highest wealth,\nand the one you can trust, the closest kin.\n— Buddha",
+"Better than a thousand sayings of empty words\nis a single meaningful one that calms whoever hears it.\n— Buddha",
+"One who recites many teachings but does not live by them\nis like a herdsman counting another man's cows.\n— Buddha",
+"By falling drops of water,\neven a great jar is filled.\n— Buddha",
 "There is no fire like passion, there is no shark like hatred,\nthere is no snare like folly, there is no torrent like greed.\n— Buddha",
 "Be a lamp\nunto yourself.\n— Buddha",
 "May all that have life be delivered\nfrom suffering.\n— Buddha",
-"The fool who knows he is a fool\nis that much wiser.\n— Buddha",
-"Conquer the angry man by love.\nConquer the ill-natured man by goodness.\n— Buddha",
-"Without health,\nlife is not life; it is only a state of languor.\n— Francois Rabelais",
+"A fool who sees his own foolishness\nis, to that extent, wise.\n— Buddha",
+"Overcome anger with calm;\novercome ill with good.\n— Buddha",
+"Without health,\nlife is not life; it is only a state of languor.\n— François Rabelais",
 "Time is the most undefinable yet paradoxical of things;\nthe past is gone, the future is not come, and the present becomes the past.\n— Charles Caleb Colton",
-"Better keep yourself clean and bright;\nyou are the window through which you must see the world.\n— George Bernard Shaw",
 "All the world's a stage,\nand all the men and women merely players.\n— William Shakespeare",
 "We know what we are,\nbut know not what we may be.\n— William Shakespeare",
 "Some are born great, some achieve greatness,\nand some have greatness thrust upon them.\n— William Shakespeare",
@@ -2307,16 +2338,15 @@ const I18N = {
 "人生で成功するために必要なのは、\n無知と自信だけだ。\n— マーク・トウェイン",
 "仏道をならふというは、\n自己をならふなり。\n— 道元",
 "自己をならふというは、\n自己をわするるなり。\n— 道元",
-"長く隠すことのできないものが三つある。\n太陽、月、そして真実だ。\n— ブッダ",
+"隠れることなく、あらわに輝くものが三つある。\n月と、太陽と、教えである。\n— ブッダ",
 "隻手の声とは何か？\n（片手で鳴る音とは何か？）\n— 白隠慧鶴",
 "ゆく河の流れは絶えずして、\nしかももとの水にあらず。\n— 鴨長明",
-"月日は百代の過客にして、\n行きかふ年も又旅人なり。\n— 松尾芭蕉",
 "至人の用心は鏡の如し。\n将らず、迎えず、応じて蔵めず。\n— 荘子",
 "昔者、荘周夢に胡蝶と為る… 未だ知らず、\n周之夢に胡蝶と為れるか、胡蝶之夢に周と為れるか。\n— 荘子",
 "千里の行も\n足下より始まる。\n— 老子",
 "義を見てせざるは\n勇無きなり。\n— 孔子",
-"あなたの痛みは、あなたの理解を覆っている殻が\n破れる時の痛みである。\n— ハリール・ジブラン",
-"悲しみがあなたの存在を深く刻めば刻むほど、\nあなたはより多くの喜びを蓄えることができる。\n— ハリール・ジブラン",
+"あなたの痛みは、あなたの理解を覆っている殻が\n破れる時の痛みである。\n— カリール・ジブラン",
+"悲しみがあなたの存在を深く刻めば刻むほど、\nあなたはより多くの喜びを蓄えることができる。\n— カリール・ジブラン",
 "私は嵐を恐れない。\n船の操縦法を学んでいるからだ。\n— ルイーザ・メイ・オルコット",
 "花の陰\nあかの他人は なかりけり。\n— 小林一茶",
 "命ある限り、\n希望はある。\n— マルクス・トゥッリウス・キケロ",
@@ -2344,19 +2374,18 @@ const I18N = {
 "法が書き記された後でも、\nそれが常に変えられぬまま残るべきではない。\n— アリストテレス",
 "美は\n神の贈り物である。\n— アリストテレス",
 "教育を受けた者と受けていない者の違いは、\n生者と死者の違いほどに大きい。\n— アリストテレス",
-"我々のすべては、\n我々が考えてきたことの結果である。\n— ブッダ",
-"健康は最大の贈り物、満足は最大の富、\n誠実は最良の関係である。\n— ブッダ",
-"千の空虚な言葉よりも、\n平和をもたらす一言の方が良い。\n— ブッダ",
-"どれほど聖なる言葉を読み、語ろうと、\nそれを行わなければ何の益になろうか。\n— ブッダ",
-"一滴ずつ\n水瓶は満ちる。\n— ブッダ",
+"ものごとは心に先立たれ、\n心を主とし、心によって作られる。\n— ブッダ",
+"健康は最高の利得、満足は最高の財産、\n信頼は最高の縁者である。\n— ブッダ",
+"意味のない言葉を千語るよりも、\n聞いて心の静まる一語がまさる。\n— ブッダ",
+"多くの教えを唱えても、それを行わない人は、\n他人の牛を数える牛飼いのようなものだ。\n— ブッダ",
+"水のしずくが落ちつづければ、\n大きな水瓶も満ちる。\n— ブッダ",
 "情熱のような火はなく、憎しみのような鮫はなく、\n愚かさのような罠はなく、貪欲のような奔流はない。\n— ブッダ",
 "自分自身を\n灯火とせよ。\n— ブッダ",
 "命を持つすべてのものが、\n苦しみから解き放たれますように。\n— ブッダ",
-"自分が愚かであることを知っている愚か者は、\nそれだけ賢い。\n— ブッダ",
-"怒れる者は愛で征服せよ。\n意地の悪い者は善で征服せよ。\n— ブッダ",
+"おのれの愚かさに気づく愚か者は、\nそのぶんだけ賢い。\n— ブッダ",
+"怒りには、怒らないことで勝て。\n悪いことには、善いことで勝て。\n— ブッダ",
 "健康なくして人生は人生ではない。\nそれはただ衰弱の状態にすぎない。\n— フランソワ・ラブレー",
 "時間は最も定義しがたい、しかし逆説的なものである。\n過去は去り、未来は来ず、現在は過去となる。\n— チャールズ・ケイレブ・コルトン",
-"自分自身を清く、明るく保て。\nあなたは世界を見るための窓なのだから。\n— ジョージ・バーナード・ショー",
 "この世はすべてが舞台、\nそしてすべての男も女もただの役者にすぎない。\n— ウィリアム・シェイクスピア",
 "我々は今の自分が何かを知っているが、\n何になりうるかは知らない。\n— ウィリアム・シェイクスピア",
 "ある者は偉大に生まれ、ある者は偉大さを成し遂げ、\nある者には偉大さが押し付けられる。\n— ウィリアム・シェイクスピア",
@@ -2410,7 +2439,6 @@ const I18N = {
 
   kizunaEN: [
 "We are all in the gutter,\nbut some of us are looking at the stars.\n— Oscar Wilde",
-"I am not afraid of storms,\nfor I am learning how to sail my ship.\n— Louisa May Alcott",
 "To endure\nis to conquer.\n— Proverb",
 "Fall seven times\nand stand up eight.\n— Japanese Proverb",
 "Stars, hide your fires;\nLet not light see my black and deep desires.\n— William Shakespeare",
@@ -2419,7 +2447,7 @@ const I18N = {
 "Life itself is the most wonderful\nfairy tale.\n— Hans Christian Andersen",
 "Every saint has a past,\nand every sinner has a future.\n— Oscar Wilde",
 "We loved with a love\nthat was more than love.\n— Edgar Allan Poe",
-"Whatever our souls are made of,\nhis and mine are the same.\n— Emily Bronte",
+"Whatever our souls are made of,\nhis and mine are the same.\n— Emily Brontë",
 "Hope is the thing with feathers\nthat perches in the soul.\n— Emily Dickinson",
 "To love or have loved, that is enough.\nAsk nothing further.\n— Victor Hugo",
 "No man is an island,\nentire of itself.\n— John Donne",
@@ -2434,18 +2462,15 @@ const I18N = {
 "There is no greatness where there is no\nsimplicity, goodness, and truth.\n— Leo Tolstoy",
 "The two most powerful warriors\nare patience and time.\n— Leo Tolstoy",
 "To mourn a mischief that is past and gone\nis the next way to draw new mischief on.\n— William Shakespeare",
-"There is nothing either good or bad,\nbut thinking makes it so.\n— William Shakespeare",
 "Love all, trust a few,\ndo wrong to none.\n— William Shakespeare",
-"The robbed that smiles,\nsteals something from the thief.\n— William Shakespeare",
 "How poor are they that have not patience!\nWhat wound did ever heal but by degrees?\n— William Shakespeare",
-"I would always rather be happy\nthan dignified.\n— Charlotte Bronte",
-"I am no bird; and no net ensnares me:\nI am a free human being with an independent will.\n— Charlotte Bronte",
-"Life appears to me too short to be spent\nin nursing animosity or registering wrongs.\n— Charlotte Bronte",
+"I would always rather be happy\nthan dignified.\n— Charlotte Brontë",
+"I am no bird; and no net ensnares me:\nI am a free human being with an independent will.\n— Charlotte Brontë",
+"Life appears to me too short to be spent\nin nursing animosity or registering wrongs.\n— Charlotte Brontë",
 "Though the wind blows,\nthe mountain does not move.\n— Zen Proverb",
 "Even dust, when piled up,\ncan become a mountain.\n— Japanese Proverb",
-"Radiate boundless love\ntowards the entire world.\n— Buddha",
+"Toward the whole world,\nlet the heart grow kind without limit.\n— Buddha",
 "When it is dark enough,\nyou can see the stars.\n— Ralph Waldo Emerson",
-"He who has a why to live for\ncan bear almost any how.\n— Friedrich Nietzsche",
 "Love is composed of a single soul\ninhabiting two bodies.\n— Aristotle",
 "There is always some madness in love.\nBut there is also always some reason in madness.\n— Friedrich Nietzsche",
 "The greatest happiness of life is the conviction that we are loved;\nloved for ourselves, or rather, loved in spite of ourselves.\n— Victor Hugo",
@@ -2453,11 +2478,7 @@ const I18N = {
 "I am so clever that sometimes I don't understand\na single word of what I am saying.\n— Oscar Wilde",
 "Experience is simply the name\nwe give our mistakes.\n— Oscar Wilde",
 "The truth is rarely pure\nand never simple.\n— Oscar Wilde",
-"Without music,\nlife would be a mistake.\n— Friedrich Nietzsche",
 "Good friends, good books, and a sleepy conscience:\nthis is the ideal life.\n— Mark Twain",
-"The fool doth think he is wise,\nbut the wise man knows himself to be a fool.\n— William Shakespeare",
-"Whenever you find yourself on the side of the majority,\nit is time to pause and reflect.\n— Mark Twain",
-"To know others is wisdom;\nto know yourself is clear sight.\n— Lao Tzu",
 "To overcome others takes force;\nto overcome yourself takes strength.\n— Lao Tzu",
 "Whoever knows contentment\nis content always.\n— Lao Tzu",
 "The swan stays white\nwithout bathing every day.\n— Zhuangzi",
@@ -2475,8 +2496,6 @@ const I18N = {
 "When marrying, ask yourself this question:\nDo you believe that you will be able to converse well with this person into your old age?\n— Friedrich Nietzsche",
 "He who is unable to live in society,\nor who has no need because he is sufficient for himself, must be either a beast or a god.\n— Aristotle",
 "The educated differ from the uneducated\nas much as the living from the dead.\n— Aristotle",
-"Hope is a waking dream.\n— Aristotle",
-"Friendship is a single soul\ndwelling in two bodies.\n— Aristotle",
 "If you would not be forgotten as soon as you are dead,\neither write things worth reading, or do things worth writing.\n— Benjamin Franklin",
 "Honesty is the best policy.\n— Benjamin Franklin",
 "Lost time is never found again.\n— Benjamin Franklin",
@@ -2492,7 +2511,6 @@ const I18N = {
 "Liberty, when it begins to take root,\nis a plant of rapid growth.\n— George Washington",
 "When you know a thing, to hold that you know it; and when you do not know a thing,\nto allow that you do not know it — this is knowledge.\n— Confucius",
 "He who learns but does not think, is lost!\nHe who thinks but does not learn is in great danger.\n— Confucius",
-"When anger rises,\nthink of the consequences.\n— Confucius",
 "If you make a mistake and do not correct it,\nthis is called a mistake.\n— Confucius",
 "Hold faithfulness and sincerity as first principles.\n— Confucius",
 "When you see a worthy person,\nendeavor to emulate him.\n— Confucius",
@@ -2501,10 +2519,8 @@ const I18N = {
 "Our truest life is when we are in dreams\nawake.\n— Henry David Thoreau",
 "I count him braver who overcomes his desires\nthan him who conquers his enemies.\n— Aristotle",
 "Even in the mud and scum of things,\nsomething always, always sings.\n— Ralph Waldo Emerson",
-"Your pain is the breaking of the shell\nthat encloses your understanding.\n— Kahlil Gibran",
 "And ever has it been that love knows not its own depth\nuntil the hour of separation.\n— Kahlil Gibran",
 "When you are sorrowful look again in your heart,\nand you shall see that in truth you are weeping for that which has been your delight.\n— Kahlil Gibran",
-"The deeper that sorrow carves into your being,\nthe more joy you can contain.\n— Kahlil Gibran",
 "Trust in dreams,\nfor in them is hidden the gate to eternity.\n— Kahlil Gibran",
 "You give but little when you give of your possessions.\nIt is when you give of yourself that you truly give.\n— Kahlil Gibran",
 "Doubt is a pain too lonely\nto know that faith is his twin brother.\n— Kahlil Gibran",
@@ -2522,16 +2538,15 @@ const I18N = {
 "I am out with lanterns,\nlooking for myself.\n— Emily Dickinson",
 "We never know how high we are\ntill we are called to rise.\n— Emily Dickinson",
 "Pain has an element of blank;\nit cannot recollect when it began, or if there was a day when it was not.\n— Emily Dickinson",
-"Have patience with everything unresolved in your heart,\nand try to love the questions themselves.\n— Rainer Maria Rilke",
+"Bear gently with all that is still unsolved in your heart,\nand try to hold the questions themselves dear.\n— Rainer Maria Rilke",
 "Let everything happen to you: beauty and terror.\nOnly keep going. No feeling is the farthest.\n— Rainer Maria Rilke",
-"Perhaps all the dragons in our lives are princesses\nwaiting only to see us, just once, beautiful and brave.\n— Rainer Maria Rilke",
-"If your everyday life seems poor, do not blame it;\nblame yourself — you are not yet poet enough to call forth its riches.\n— Rainer Maria Rilke",
+"It may be that every dragon in our life is a princess\nwho only waits to see us, once, lovely and brave.\n— Rainer Maria Rilke",
+"When your daily life looks poor to you, do not accuse it.\nAccuse yourself: say you are not yet poet enough to call up its wealth.\n— Rainer Maria Rilke",
 "In every walk with nature\none receives far more than he seeks.\n— John Muir",
 "The mountains are calling\nand I must go.\n— John Muir",
 "Climb the mountains and get their good tidings.\n— John Muir",
 "Going to the mountains is going home.\n— John Muir",
 "How glorious a greeting the sun gives the mountains!\n— John Muir",
-"Imagination is more important than knowledge.\n— Albert Einstein",
 "I was taught that the way of progress\nwas neither swift nor easy.\n— Marie Curie",
 "You cannot hope to build a better world\nwithout improving the individuals.\n— Marie Curie",
 "All my life through, the new sights of Nature\nmade me rejoice like a child.\n— Marie Curie",
@@ -2570,7 +2585,6 @@ const I18N = {
 "If I have seen further it is by standing on the shoulders of giants.\n— Isaac Newton",
 "To myself I am only a child playing on the beach,\nwhile vast oceans of truth lie undiscovered before me.\n— Isaac Newton",
 "A man who dares to waste one hour of time\nhas not discovered the value of life.\n— Charles Darwin",
-"All the world's a stage,\nand all the men and women merely players.\n— William Shakespeare",
 "To thine own self be true.\n— William Shakespeare",
 "Iron rusts from disuse;\nstagnant water loses its purity; even so does inaction sap the vigour of the mind.\n— Leonardo da Vinci",
 "Chance favors only the prepared mind.\n— Louis Pasteur",
@@ -2586,15 +2600,12 @@ const I18N = {
 "How very little can be done under the spirit of fear.\n— Florence Nightingale",
 "We don't receive wisdom; we must discover it for ourselves\nafter a journey no one can take for us.\n— Marcel Proust",
 "Live in the sunshine, swim in the sea,\ndrink the wild air.\n— Ralph Waldo Emerson",
-"To live is the rarest thing in the world.\nMost people exist, that is all.\n— Oscar Wilde",
 "What do we live for, if it is not to make life less difficult for each other?\n— George Eliot"
   ],
 
   kizunaJA: [
 "私たちは皆ドブの中にいるが、\nそこから星を見上げている者もいる。\n— オスカー・ワイルド",
-"私は嵐を恐れない。\n船の操縦法を学んでいるからだ。\n— ルイーザ・メイ・オルコット",
 "耐えることは、\n征服することだ。\n— 諺",
-"七転び\n八起き。\n— 日本のことわざ",
 "星よ、お前の火を隠せ。\n光に私の黒く深い欲望を見せないように。\n— ウィリアム・シェイクスピア",
 "私は、私が出会った\nすべてのものの一部である。\n— アルフレッド・ロード・テニスン",
 "半ば癒やされた希望を生み出さないほど、\n絶対的な絶望はない。\n— ジョージ・エリオット",
@@ -2616,18 +2627,15 @@ const I18N = {
 "シンプルさ、善良さ、そして真実のないところに、\n偉大さはない。\n— レフ・トルストイ",
 "最も強力な二つの戦士は、\n忍耐と時間である。\n— レフ・トルストイ",
 "過ぎ去った災難を嘆くことは、\n次の災難を招き寄せる一番の道である。\n— ウィリアム・シェイクスピア",
-"本来、良いものも悪いものもない。\nただ考え方がそうさせるのだ。\n— ウィリアム・シェイクスピア",
 "すべての人を愛し、少数の人を信じ、\n誰にも悪を行うな。\n— ウィリアム・シェイクスピア",
-"微笑む奪われ者は、\n泥棒から何かを盗み返している。\n— ウィリアム・シェイクスピア",
 "忍耐を持たない者はなんと貧しいことか。\n少しずつ以外に、どんな傷が癒えたというのか？\n— ウィリアム・シェイクスピア",
 "私はいつでも、\n威厳があるよりも幸せでありたい。\n— シャーロット・ブロンテ",
 "私は鳥ではないし、どんな網にも捕らわれない。\n独立した意志を持つ自由な人間なのだ。\n— シャーロット・ブロンテ",
 "人生は、敵意を抱いたり恨みを記録したりして過ごすには、\nあまりにも短すぎる。\n— シャーロット・ブロンテ",
 "風が吹けども、\n山は動かず。\n— 禅の諺",
 "塵も積もれば\n山となる。\n— 日本のことわざ",
-"世界全体に向けて、\n限りない愛を放ちなさい。\n— ブッダ",
+"この世のすべてに向けて、\n限りない慈しみの心を育てよ。\n— ブッダ",
 "十分に暗い時、\n初めて星が見える。\n— ラルフ・ワルド・エマーソン",
-"生きる理由を持つ者は、\nいかなる困難にも耐えられる。\n— フリードリヒ・ニーチェ",
 "愛は、\n二つの肉体に宿る一つの魂から成る。\n— アリストテレス",
 "愛には常に少しの狂気がある。\nしかし、狂気の中にも常に何らかの理性がある。\n— フリードリヒ・ニーチェ",
 "人生の最大の幸福は、私たちが愛されているという確信である。\n私たちのために、あるいはむしろ、私たちにもかかわらず。\n— ヴィクトル・ユーゴー",
@@ -2635,11 +2643,7 @@ const I18N = {
 "私はとても賢いので、時々自分が言っている言葉が\n一言も理解できないことがある。\n— オスカー・ワイルド",
 "経験とは、\n私たちが自分の間違いにつける名前にすぎない。\n— オスカー・ワイルド",
 "真実が純粋であることは滅多になく、\n決して単純ではない。\n— オスカー・ワイルド",
-"音楽がなければ、\n人生はひとつの間違いであろう。\n— フリードリヒ・ニーチェ",
 "良い友、良い本、眠たげな良心。\nこれが理想の人生である。\n— マーク・トウェイン",
-"愚か者は自分を賢いと思うが、\n賢者は自分が愚かであることを知っている。\n— ウィリアム・シェイクスピア",
-"自分が多数派の側にいると気づいた時はいつでも、\n立ち止まって反省する時である。\n— マーク・トウェイン",
-"人を知る者は智、\n自らを知る者は明なり。\n— 老子",
 "人に勝つ者は力あり、\n自らに勝つ者は強し。\n— 老子",
 "足るを知るの足るは、\n常に足る。\n— 老子",
 "雪雁は自らを白くするために\n水浴びをする必要はない。\n— 荘子",
@@ -2656,9 +2660,6 @@ const I18N = {
 "事実はなく、ただ解釈があるだけだ。\n— フリードリヒ・ニーチェ",
 "結婚する時、自問せよ。「老いてもこの人と\nよく語り合えると信じられるか」と。\n— フリードリヒ・ニーチェ",
 "社会の中で生きられぬ者、あるいは自足ゆえに必要としない者は、\n獣か神かのどちらかである。\n— アリストテレス",
-"教育を受けた者と受けていない者の違いは、\n生者と死者の違いほどに大きい。\n— アリストテレス",
-"希望とは目覚めながら見る夢である。\n— アリストテレス",
-"友情とは、二つの肉体に\n宿る一つの魂である。\n— アリストテレス",
 "死後すぐに忘れられたくないなら、読む価値あるものを書くか、\n書かれる価値あることをせよ。\n— ベンジャミン・フランクリン",
 "正直は最良の策である。\n— ベンジャミン・フランクリン",
 "失われた時間は、\n二度と戻らぬ。\n— ベンジャミン・フランクリン",
@@ -2674,7 +2675,6 @@ const I18N = {
 "自由は根を張り始めると、\n速やかに育つ植物である。\n— ジョージ・ワシントン",
 "知ることを知るとし、知らぬことを知らぬとせよ。\nこれが知るということなり。\n— 孔子",
 "学んで思わざれば則ち罔し。\n思いて学ばざれば則ち殆し。\n— 孔子",
-"怒りがこみ上げたら、\nその結果を考えよ。\n— 孔子",
 "過ちて改めざる、\nこれを過ちと謂う。\n— 孔子",
 "信実と誠を第一の原則として\n保て。\n— 孔子",
 "賢人を見たら、\nそれに倣うよう努めよ。\n— 孔子",
@@ -2706,18 +2706,17 @@ const I18N = {
 "痛みには空白の要素がある。\nそれはいつ始まったかを思い出せない。それがなかった日があったかも。\n— エミリー・ディキンソン",
 "心の中で解決されていないものすべてに、忍耐強くあれ。\nそして、問いそのものを愛することを試みよ。\n— ライナー・マリア・リルケ",
 "すべてを、身に起こるままに——美しさも、恐ろしさも。\nただ歩みつづけよ。どんな感情も、いちばん遠いものではない。\n— ライナー・マリア・リルケ",
-"私たちの人生のすべての竜は、おそらく姫であって、\nたった一度、美しく勇敢に振る舞う私たちを見るのを待っている。\n— ライナー・マリア・リルケ",
+"わたしたちの人生の竜は、みな姫君なのかもしれない。\n美しく勇気あるわたしたちを、一度見たいと待っているだけの。\n— ライナー・マリア・リルケ",
 "日々の生活が貧しく見えるなら、それを責めるな。\n自分を責めよ——その豊かさを呼び出すだけの詩人ではないと。\n— ライナー・マリア・リルケ",
 "自然の中で一歩歩むごとに、\n人は求める以上のものを受け取る。\n— ジョン・ミューア",
 "山々が呼んでいる。\n私は行かねばならない。\n— ジョン・ミューア",
 "山に登り、その良き便りを受け取れ。\n— ジョン・ミューア",
 "山に行くことは、家に帰ることである。\n— ジョン・ミューア",
 "太陽が山々を迎える挨拶の、\nなんと荘厳なことか。\n— ジョン・ミューア",
-"想像力は知識より重要である。\n— アルベルト・アインシュタイン",
 "進歩への道は、速くも易しくもないと教えられた。\n— マリー・キュリー",
 "個人を向上させずに、\nよりよい世界を築くことは望めない。\n— マリー・キュリー",
 "生涯を通じて、自然の新しい姿は、\n私を子どものように喜ばせた。\n— マリー・キュリー",
-"音楽は、言葉にできず、\n沈黙にもとどめておけないものを表す。\n— ヴィクトル・ユゴー",
+"音楽は、言葉にできず、\n沈黙にもとどめておけないものを表す。\n— ヴィクトル・ユーゴー",
 "偉大なる人生とは、\n若き理念が成熟した年齢によって実行されたものである。\n— アルフレッド・ド・ヴィニー",
 "優しくあれ。あなたが出会うすべての人は\n厳しい戦いを戦っている。\n— イアン・マクラーレン",
 "本なしで医学を学ぶ者は海図なき海を航海する。\nしかし患者なしで医学を学ぶ者は、そもそも海に出ぬ。\n— ウィリアム・オスラー",
@@ -2799,6 +2798,13 @@ const I18N = {
       const key = el.dataset.i18n;
       if (this.S[key]) el.innerHTML = this.t(key);
     });
+    document.title = 'Dopamirage — ' + this.t('portal_subtitle').replace(/<[^>]+>/g, '');
+    const vs = document.getElementById('volume-slider');
+    vs.title = this.pick({ en: 'Volume', ja: '音量', es: 'Volumen', pt: 'Volume', zh: '音量' });
+    vs.setAttribute('aria-label', vs.title);
+    const mute = document.getElementById('audio-toggle-btn');
+    mute.title = this.pick({ en: 'Sound on / off', ja: '音を出す・消す', es: 'Activar o silenciar el sonido', pt: 'Ligar ou silenciar o som', zh: '开启／关闭声音' });
+    mute.setAttribute('aria-label', mute.title);
     const ki = document.getElementById('kiz-input');
     if (ki) ki.placeholder = this.t('kiz_placeholder');
     const wi = document.getElementById('wick-intent');
@@ -4324,18 +4330,9 @@ const Modals = {
     const def = map[modeKey];
     if (!def) return;
     document.getElementById('info-modal-title').textContent = I18N.t(def.title);
-    const enBody = I18N.S[def.en];
-    const jaBody = I18N.S[def.ja];
+    /* One language at a time, the one the visitor chose */
     const base = def.en.replace(/_en$/, '');
-    const primary = I18N.S[base + '_' + I18N.lang] || enBody;
-    /* English and Japanese keep their original bilingual layout (the other
-       language beneath, in grey). Other languages show one clear text. */
-    const secondary = I18N.lang === 'en' ? jaBody : (I18N.lang === 'ja' ? enBody : '');
-    document.getElementById('info-modal-body-primary').textContent = primary;
-    const secEl = document.getElementById('info-modal-body-secondary');
-    secEl.textContent = secondary;
-    secEl.style.fontFamily = I18N.lang === 'ja' ? "'EB Garamond', Georgia, serif" : "'Noto Serif JP', serif";
-    secEl.classList.toggle('hidden', !secondary);
+    document.getElementById('info-modal-body-primary').textContent = I18N.S[base + '_' + I18N.lang] || I18N.S[def.en];
     document.getElementById('info-modal-recommend').textContent = I18N.t(def.rec);
     document.getElementById('info-modal').classList.remove('hidden');
   },
@@ -4433,7 +4430,7 @@ const Modals = {
     const secretsHTML = allSecrets.map(k => {
       const seen = !!found[k];
       const ch = glyphs[k] || '・';
-      return '<span style="display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;font-family:\'Noto Serif JP\',serif;font-size:18px;border:1px solid rgba(26,26,26,0.10);margin:2px;color:' + (seen ? 'var(--gold)' : 'rgba(26,26,26,0.12)') + ';background:' + (seen ? 'rgba(184,148,86,0.05)' : 'transparent') + ';">' + (seen ? ch : '・') + '</span>';
+      return '<span style="display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;font-family:\'Noto Serif JP\',serif;font-size:18px;border:1px solid rgba(26,26,26,0.10);margin:2px;color:' + (seen ? 'var(--gold-text)' : 'rgba(26,26,26,0.12)') + ';background:' + (seen ? 'rgba(184,148,86,0.05)' : 'transparent') + ';">' + (seen ? ch : '・') + '</span>';
     }).join('');
     /* Append a dedicated discoveries section. Replace any prior render. */
     let discoverEl = document.getElementById('archive-discover');
@@ -5441,7 +5438,7 @@ const Wick = {
     this.canvas.addEventListener('touchstart', (e) => { e.preventDefault(); this.handleFlameClick(e.touches[0] || e); }, { passive: false });
     /* HOLD-TO-STOP — 2.5s press with visible ring fill, then a slow
        animated extinguish. The delay friction is deliberate: it gives
-       impulsive stops a moment to subside (ADHD-friendly impulse buffer). */
+       impulsive stops a moment to subside (no accidental endings). */
     this._stopHoldStart = 0;
     this._stopHoldRAF = null;
     this._stopHoldDuration = 4000;
@@ -7014,7 +7011,7 @@ const Kizuna = {
 
 /* ============================================================
    TSUBOMI 蕾 — Bilateral Stimulation × Box Breathing (4-4-4-4)
-   ── EMDR-inspired horizontal light pulse + spatial-audio
+   ── Horizontal light pulse + spatial-audio
       ping + 0.0625Hz box-breath ring.
    ============================================================ */
 const Tsubomi = {
@@ -8641,7 +8638,7 @@ const Season = {
     const el = document.getElementById('season-line');
     if (!el) return;
     const d = this.describe();
-    el.innerHTML = '<span class="s-kanji">' + d.head + '</span><span class="s-sub">' + d.sub + '</span>';
+    el.innerHTML = '<span class="s-kanji">' + d.head + '</span> <span class="s-sub">' + d.sub + '</span>';
     el.setAttribute('aria-label', d.aria);
     el.title = d.title;
   }
@@ -8683,7 +8680,7 @@ const Guide = {
           '<b>部屋に入る・出る</b> ── 入口のカードを選ぶと部屋へ。左上の小さな点、<kbd>Esc</kbd>、またはブラウザの「戻る」で入口に戻れます。',
           '<b>仕組みを知る</b> ── 部屋の右上の <i>i</i> で、その部屋が何をしているのかを読めます。',
           '<b>静けさ</b> ── しばらく触れずにいると、上の表示は薄れていきます。長くとどまるほど、画面全体もすこしずつ落ち着いた色になります。',
-          '<b>言葉</b> ── 左上の「EN · 日本語」で切り替えられます。選んだ言葉は次回も覚えています。'
+          '<b>言葉</b> ── 左上の言語ボタンで、五つの言葉から選べます。選んだ言葉は次回も覚えています。'
         ]
       },
       roomsTitle: '六つの部屋',
@@ -8728,7 +8725,7 @@ const Guide = {
       care: { title: '大切なこと', items: [
         'ここは、ささやかな静かな部屋にすぎません。医療機器ではなく、病気の診断・治療・予防を目的としたものでもありません。',
         '光の変化に敏感な方（光感受性てんかんなど）は、Veil と Tsubomi をご注意のうえお使いください。',
-        'Tsubomi は EMDR などの考え方を参考にしていますが、療法そのものではありません。つらい記憶が強く揺れるときは、専門家と一緒に。',
+        'Tsubomi は療法ではありません。つらい記憶が強く揺れるときは、専門家と一緒に。',
         'Hoko では周囲の安全を第一に。Veil で光に気分が悪くなったら、すぐに目を離してください。',
         '心がほんとうに重いときは、お医者さん、カウンセラー、お近くの相談窓口へ。'
       ] },
@@ -8791,7 +8788,7 @@ const Guide = {
       care: { title: 'Cuídate', items: [
         'Esto es solo una pequeña habitación tranquila. No es un producto sanitario ni pretende diagnosticar, tratar o prevenir ninguna enfermedad.',
         'Si eres sensible a los cambios de luz (por ejemplo, epilepsia fotosensible), ten cuidado con Veil y Tsubomi.',
-        'Tsubomi toma ideas de técnicas bilaterales como la EMDR, pero no es terapia. Si se remueven recuerdos difíciles, trabájalos con un profesional.',
+        'Tsubomi no es una terapia. Si se remueven recuerdos difíciles, trabájalos con un profesional.',
         'En Hoko, tu entorno es lo primero. Si la luz de Veil te sienta mal, aparta la vista.',
         'Si algo más pesado se ha instalado en ti, busca a un médico, un terapeuta o una línea de ayuda cerca de ti.'
       ] },
@@ -8854,7 +8851,7 @@ const Guide = {
       care: { title: 'Cuida-te', items: [
         'Isto é apenas um pequeno quarto silencioso. Não é um dispositivo médico nem se destina a diagnosticar, tratar ou prevenir qualquer doença.',
         'Se fores sensível a mudanças de luz (por exemplo, epilepsia fotossensível), tem cuidado com o Veil e o Tsubomi.',
-        'O Tsubomi inspira-se em técnicas bilaterais como o EMDR, mas não é terapia. Se memórias difíceis se agitarem, trabalha-as com um profissional.',
+        'O Tsubomi não é uma terapia. Se memórias difíceis se agitarem, trabalha-as com um profissional.',
         'No Hoko, o que te rodeia vem primeiro. Se a luz do Veil te fizer sentir mal, desvia o olhar.',
         'Se algo mais pesado se instalou em ti, procura um médico, um terapeuta ou uma linha de apoio perto de ti.'
       ] },
@@ -8917,7 +8914,7 @@ const Guide = {
       care: { title: '请照顾好自己', items: [
         '这里只是一个小小的安静房间。它不是医疗器械，也不用于诊断、治疗或预防任何疾病。',
         '如果你对光线变化敏感（例如光敏性癫痫），使用 Veil 和 Tsubomi 时请多加注意。',
-        'Tsubomi 借鉴了 EMDR 等双侧刺激的思路，但它本身不是疗法。如果痛苦的记忆被强烈触动，请在专业人士的陪伴下面对。',
+        'Tsubomi 不是疗法。如果痛苦的记忆被强烈触动，请在专业人士的陪伴下面对。',
         '在 Hoko 中，请把周围的安全放在第一位。如果 Veil 的光让你不适，请移开视线。',
         '如果有更沉重的东西压在心上，请联系身边的医生、心理咨询师或求助热线。'
       ] },
@@ -8935,7 +8932,7 @@ const Guide = {
           '<b>Coming and going</b> — choose a card to enter a room. The small dot at the top-left, <kbd>Esc</kbd>, or your browser\'s Back button returns you here.',
           '<b>How it works</b> — the <i>i</i> at the top-right of each room explains what it is doing.',
           '<b>Quiet</b> — leave things alone for a while and the controls fade. Stay longer and the whole scene slowly settles into softer colour.',
-          '<b>Language</b> — switch with “EN · 日本語” at the top-left. Your choice is remembered.'
+          '<b>Language</b> — choose one of five with the language button at the top-left. Your choice is remembered.'
         ]
       },
       roomsTitle: 'The six rooms',
@@ -8980,7 +8977,7 @@ const Guide = {
       care: { title: 'Take care', items: [
         'This is only a small quiet room. It is not a medical device and is not meant to diagnose, treat or prevent any condition.',
         'If you are sensitive to changing light (for example photosensitive epilepsy), take care with Veil and Tsubomi.',
-        'Tsubomi borrows ideas from bilateral techniques such as EMDR but is not therapy. If hard memories stir strongly, work through them with a professional.',
+        'Tsubomi is not therapy. If hard memories stir strongly, work through them with a professional.',
         'In Hoko, put your surroundings first. If the light in Veil makes you feel unwell, look away.',
         'If something heavier is sitting in you, please reach for a doctor, a counsellor, or a support line near you.'
       ] },
@@ -9192,7 +9189,7 @@ const Router = {
     if (!this.inRoom(mode)) {
       document.body.classList.remove('idle-dim');
       document.body.classList.remove('breath-pulse');
-      if (mode === 'portal') { Previews.startIfPortalVisible(); Season.render(); }
+      if (mode === 'portal') { target.scrollTop = 0; Previews.startIfPortalVisible(); Season.render(); }
       else Previews.stop();
       if (mode === 'guide') { Guide.render(); target.scrollTop = 0; State.data.guideSeen = true; State.save(); Portal.refreshFirstHint(); }
     } else {
